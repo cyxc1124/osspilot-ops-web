@@ -37,7 +37,7 @@
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.6.0",
     "prettier": "^3.4.2",
-    "typescript-eslint": "^8.61.1"
+    "typescript-eslint": "^8.68.0"
   },
   "engines": {
     "node": ">=20"
